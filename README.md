@@ -1,16 +1,25 @@
-## Hi there 👋
+# Welcome to Al-Jannat Shop
 
-<!--
-**aljannatshop/aljannatshop** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to Al-Jannat Shop, your online shopping destination in Pakistan.
 
-Here are some ideas to get you started:
+We offer a variety of products, including:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Mobile Accessories
+- Electronics
+- Gadgets
+- Fashion and Clothing
+
+Our goal is to provide quality products and a convenient online shopping experience.
+
+## Visit Our Official Website
+
+https://aljannat.shop/
+
+## Contact Us
+
+WhatsApp: +92 313 7792869
+
+Location: Kot Momin, Pakistan
+
+---
+© Al-Jannat Shop. All Rights Reserved.
