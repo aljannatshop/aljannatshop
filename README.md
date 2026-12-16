@@ -23,3 +23,13 @@ Location: Kot Momin, Pakistan
 
 ---
 © Al-Jannat Shop. All Rights Reserved.
+Follow Al-Jannat Shop
+
+Stay connected with us on social media:
+
+- "LinkedIn" (https://www.linkedin.com/in/aljannat-shop-53a4b9453))
+- "Facebook" (https://www.facebook.com/profile.php?id=61591545372155))
+- "Instagram" (https://www.instagram.com/aljannat.shop1?dmpr=MWM2ajRmankwNGlwag==)
+- "TikTok" (https://www.tiktok.com/@aljannat.shop?_r=1&_t=ZS-9CGejMkzClg)
+
+Visit our official website: https://aljannat.shop/
