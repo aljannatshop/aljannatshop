@@ -32,4 +32,3 @@ Stay connected with us on social media:
 - "Instagram" (https://www.instagram.com/aljannat.shop1?dmpr=MWM2ajRmankwNGlwag==)
 - "TikTok" (https://www.tiktok.com/@aljannat.shop?_r=1&_t=ZS-9CGejMkzClg)
 
-Visit our official website: https://aljannat.shop/
