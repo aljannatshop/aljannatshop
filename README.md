@@ -20,7 +20,9 @@ https://aljannat.shop/
 WhatsApp: +92 313 7792869
 
 Location: Kot Momin, Pakistan
+Google Business Profile
 
+"Visit Al-Jannat Shop on Google" (https://share.google/4HKM7ZCsDaDBg2Fl0)
 ---
 © Al-Jannat Shop. All Rights Reserved.
 Follow Al-Jannat Shop
